@@ -12,7 +12,7 @@
   "appearance": {
     "theme": "system",
     "animations": true,
-    "interfaceSize": "standard",
+    "interfaceSize": "larger",
     "compactMode": false,
     "compactBarCommands": [
       "command:clipboard-history",
@@ -231,6 +231,7 @@
   "snippets": {
     "showInLauncher": true,
     "folder": null,
+    "defaultAction": "paste",
     "commands": {}
   },
   "navigation": {
