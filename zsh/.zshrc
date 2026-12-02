@@ -19,6 +19,7 @@ shell_includes=(
     macos
     nmap
     npx
+    vite-plus
     vscode
     yt-dlp
     zoxide

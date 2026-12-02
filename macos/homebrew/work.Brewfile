@@ -1,4 +1,5 @@
 tap "saffsanity/sill", trusted: true
+tap "voidzero-dev/vite-plus", "https://github.com/voidzero-dev/vite-plus"
 brew "bat"
 brew "curl"
 brew "eza"
@@ -20,6 +21,7 @@ brew "starship"
 brew "the_silver_searcher"
 brew "vim"
 brew "zoxide"
+brew "voidzero-dev/vite-plus/vp"
 cask "1password"
 cask "1password-cli"
 cask "affinity"
@@ -46,6 +48,28 @@ cask "visual-studio-code"
 cask "vorssaint"
 cask "zed"
 cask "zoom"
+mas "1Password for Safari", id: 1569813296
 mas "Bitdefender Virus Scanner", id: 500154009
+mas "Keynote", id: 409183694
+mas "Numbers", id: 409203825
+mas "Pages", id: 409201541
 mas "PairVPN", id: 1347012179
 mas "Pixelmator Pro", id: 1289583905
+vscode "bmewburn.vscode-intelephense-client"
+vscode "bradlc.vscode-tailwindcss"
+vscode "dbaeumer.vscode-eslint"
+vscode "editorconfig.editorconfig"
+vscode "esbenp.prettier-vscode"
+vscode "github.vscode-github-actions"
+vscode "laravel.vscode-laravel"
+vscode "llvm-vs-code-extensions.lldb-dap"
+vscode "mehedidracula.php-namespace-resolver"
+vscode "ms-azuretools.vscode-containers"
+vscode "ms-vscode-remote.remote-containers"
+vscode "ms-vsliveshare.vsliveshare"
+vscode "oxc.oxc-vscode"
+vscode "streetsidesoftware.code-spell-checker"
+vscode "teabyii.ayu"
+vscode "vitest.explorer"
+vscode "vscodevim.vim"
+vscode "vue.volar"
