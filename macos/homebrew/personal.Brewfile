@@ -1,4 +1,5 @@
 tap "saffsanity/sill", trusted: true
+tap "voidzero-dev/vite-plus", "https://github.com/voidzero-dev/vite-plus"
 brew "bat"
 brew "curl"
 brew "eza"
@@ -24,6 +25,7 @@ brew "vim"
 brew "viu"
 brew "yt-dlp"
 brew "zoxide"
+brew "voidzero-dev/vite-plus/vp"
 cask "1password"
 cask "1password-cli"
 cask "affinity"
