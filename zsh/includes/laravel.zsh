@@ -1,3 +1,8 @@
+# load the laravel cli environment if it exists
+if [[ -f "$HOME/.config/laravel-cli/env.sh" ]]; then
+    . "$HOME/.config/laravel-cli/env.sh"
+fi
+
 # run laravel sail anywhere in repo path
 function sail() {
     local base_path sail_script
@@ -12,7 +17,7 @@ function sail() {
     "$sail_script" "$@"
 }
 
-# aliases
+# sail aliases
 alias sart="sail artisan"
 alias sd="sail down"
 alias smfs="sail artisan migrate:fresh --seed"

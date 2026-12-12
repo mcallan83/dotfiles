@@ -15,7 +15,7 @@ shell_includes=(
     eza
     fzf
     git
-    laravel-sail
+    laravel
     macos
     nmap
     npx

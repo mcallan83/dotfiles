@@ -27,15 +27,15 @@ if (( ! ${plugins[(Ie)php]} )); then
   mise plugins install php 'https://github.com/verzly/mise-php#latest'
 fi
 
-# install and configure php and rust
+# install php
+mise config set --global env._.php.pie_extensions 'phpredis/phpredis'
 mise use --global "php@$PHP_VERSION"
+
+# install rust
 mise use --global "rust@$RUST_VERSION"
 
 mise_env="$(mise env --shell zsh)"
 eval "$mise_env"
-
-# install laravel installer
-composer global require laravel/installer
 
 # install pnpm
 export PNPM_HOME="$HOME/Library/pnpm"
@@ -76,6 +76,9 @@ if read -r "answer?Would you like to install a Brewfile? [y/N] " &&
     print 'Brewfile selection cancelled; continuing without Homebrew install.'
   fi
 fi
+
+# install laravel cli
+curl -fsSL https://laravel.com/install.sh | LARAVEL_CLI_NO_MODIFY_PATH=1 sh
 
 # install khord
 if [[ ! -d /Applications/Khord.app ]]; then
